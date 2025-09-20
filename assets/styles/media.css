@@ -1,0 +1,47 @@
+@media (max-width: 1441px) {
+  .sign-up__form {
+    row-gap: 20px;
+  }
+  .sign-up__policy {
+    margin-top: 10px;
+    }
+  .sign-up__right {
+    padding-top: 66px;
+  }
+  }
+@media (max-width: 1025px) {
+  .sign-up__inp {
+    width: auto;
+  }
+  .sign-up__error {
+    position: static;
+  }
+  .sign-up__inp {
+    height: 46px;
+  }
+  .sign-up__creat {
+    height: 54px;
+  }
+}
+@media (max-width: 769px) {
+  .sign-up__left {
+    width: 25%;
+  }
+  .sign-up__right {
+    width: 25%;
+  }
+}
+@media (max-width: 426px) {
+  .sign-up__left {
+    width: 7%;
+  }
+  .sign-up__right {
+    width: 93%;
+    padding: 46px 15px;
+  }
+  .sign-up__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
